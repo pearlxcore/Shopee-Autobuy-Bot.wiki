@@ -18,6 +18,6 @@
 
 **You can use either of these formats :**
 
-`//div[contains(@class, 'O4v6r9')]`
+`//button[contains(@class, 'btn btn-solid-primary btn--l') and contains(text(), 'buy now')]`
 
-`//*[@id="main"]/div/div[2]/div[1]/div[1]/div/div/section[1]/section[1]/div[1]/div[1]/div/div[3]`
+`//*[@id="main"]/div/div[2]/div[1]/div[1]/div/div[2]/section[1]/section[2]/div/div[5]/div/div/button[2]`
